@@ -57,13 +57,6 @@
 
 ---
 
-## Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KingSharif1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KingSharif1&layout=compact&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Top languages"/>
-</p>
-
 <p align="center">
   <i>Prefer DFW / Austin · remote OK · US citizen</i>
 </p>
